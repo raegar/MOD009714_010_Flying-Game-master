@@ -40,6 +40,7 @@ public class Collectable : MonoBehaviour
         if (other.gameObject.CompareTag("Player"))
         {
             Debug.Log("Player collected the ring!");
+            ScoreManager.Instance?.AddPoint();
 
             // Play the sound effect
             if (collectSound != null)
