@@ -11,18 +11,6 @@ public class ScoreManager : MonoBehaviour
 
     private int score;
 
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-    private static void CreateScoreManager()
-    {
-        if (Instance != null)
-        {
-            return;
-        }
-
-        GameObject scoreManagerObject = new GameObject("Score Manager");
-        scoreManagerObject.AddComponent<ScoreManager>();
-    }
-
     private void Awake()
     {
         if (Instance != null && Instance != this)
